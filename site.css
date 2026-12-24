@@ -51,6 +51,8 @@ h3{font-size:18px;font-weight:600;margin:0 0 8px}
 .btn{display:inline-flex;gap:8px;align-items:center;background:var(--accent);color:#fff;padding:9px 18px;border-radius:999px;font-weight:600;font-size:14px;box-shadow:0 2px 8px rgba(29,78,137,.25)}
 [data-theme="dark"] .btn{color:#0b1220}
 .btn:hover{text-decoration:none;filter:brightness(1.08)}
+.btn.alt{background:#0f766e;box-shadow:0 2px 8px rgba(15,118,110,.25)} [data-theme="dark"] .btn.alt{background:#5cc8b8}
+.dl{display:flex;flex-wrap:wrap;gap:10px} .dl .btn{width:120px;justify-content:center}
 .place{font-size:13.5px;color:var(--muted);text-align:center;line-height:1.5}
 .affil{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:26px 0 30px;border-bottom:1px solid var(--line)}
 .aff{text-align:center;font-size:12.5px;color:var(--muted);line-height:1.45}
